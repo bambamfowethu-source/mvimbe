@@ -8,3 +8,7 @@
 - [x] Evidence Vault items open (photo viewer, audio player)
 - [x] Add a home-screen MINE entry and test-ready eight-solution mine safety hub
 - [x] Security Company guard tracking (device + control room + test route)
+- [ ] Harden Track Me mobile GPS watching, wake-lock recovery, and live diagnostics
+- [ ] Persist Track Me snapshots locally and sync through consent-gated live sessions without changing Clock In history
+- [ ] Extend mobile GPS recovery and diagnostics to Map, guard duty, live sessions, nearby alerts, and SoundAlert
+- [ ] Audit one-time GPS capture flows and verify location behavior plus mobile/desktop Track Me behavior

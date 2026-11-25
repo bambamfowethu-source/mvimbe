@@ -1,0 +1,1 @@
+ALTER TABLE public.location_updates ADD COLUMN heading double precision;

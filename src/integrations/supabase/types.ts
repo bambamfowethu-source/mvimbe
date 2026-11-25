@@ -217,6 +217,7 @@ export type Database = {
       location_updates: {
         Row: {
           accuracy: number | null
+          heading: number | null
           id: number
           lat: number
           lng: number
@@ -226,6 +227,7 @@ export type Database = {
         }
         Insert: {
           accuracy?: number | null
+          heading?: number | null
           id?: never
           lat: number
           lng: number
@@ -235,6 +237,7 @@ export type Database = {
         }
         Update: {
           accuracy?: number | null
+          heading?: number | null
           id?: never
           lat?: number
           lng?: number
