@@ -43,15 +43,15 @@ function isLocationSnapshot(value: unknown): value is TrackMeLocationSnapshot {
   if (typeof value !== "object" || value === null) return false;
   const item = value as Record<string, unknown>;
   return (
-    typeof item.lat === "number" &&
-    Number.isFinite(item.lat) &&
-    typeof item.lng === "number" &&
-    Number.isFinite(item.lng) &&
-    typeof item.accuracy === "number" &&
-    Number.isFinite(item.accuracy) &&
-    (item.speed === null || (typeof item.speed === "number" && Number.isFinite(item.speed))) &&
-    (item.heading === null || (typeof item.heading === "number" && Number.isFinite(item.heading))) &&
-    typeof item.recordedAt === "string"
+    typeof item["lat"] === "number" &&
+    Number.isFinite(item["lat"]) &&
+    typeof item["lng"] === "number" &&
+    Number.isFinite(item["lng"]) &&
+    typeof item["accuracy"] === "number" &&
+    Number.isFinite(item["accuracy"]) &&
+    (item["speed"] === null || (typeof item["speed"] === "number" && Number.isFinite(item["speed"]))) &&
+    (item["heading"] === null || (typeof item["heading"] === "number" && Number.isFinite(item["heading"]))) &&
+    typeof item["recordedAt"] === "string"
   );
 }
 
