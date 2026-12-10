@@ -12,3 +12,7 @@
 - [ ] Persist Track Me snapshots locally and sync through consent-gated live sessions without changing Clock In history
 - [ ] Extend mobile GPS recovery and diagnostics to Map, guard duty, live sessions, nearby alerts, and SoundAlert
 - [ ] Audit one-time GPS capture flows and verify location behavior plus mobile/desktop Track Me behavior
+- [ ] Redesign the welcome screen with direct guest incident reporting and real sign-in navigation
+- [ ] Replace the multi-step crime report with a six-category single-screen report and quick GPS/map-pin fallback
+- [ ] Save guest and signed-in reports, private photos, and live status checks in Lovable Cloud
+- [ ] Verify guest and signed-in report flows, mobile layout, and status confirmation
